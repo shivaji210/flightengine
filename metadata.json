@@ -1,0 +1,6 @@
+{
+  "name": "Python Flight Simulation Engine",
+  "description": "A pure Python implementation of flight kinematics, a custom neural network, and gradient boosted trees for simulated flight metadata prediction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
